@@ -25,4 +25,4 @@ Once we're confident that the scripts and functions are working they will be upl
 - VertNamesInPlotOrderNEUS      -- data file needed to run PlotOUt...
 
 ## Examples of output-plots:
-![](https://osf.io/4ju7w/)
+[Plot made using biomultiplot.r function](https://osf.io/4ju7w/)
