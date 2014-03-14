@@ -26,5 +26,7 @@ Once we're confident that the scripts and functions are working they will be upl
 
 ## Examples of output-plots:
 [Plot made using biomultiplot.r function](https://osf.io/4ju7w/)
+
 [Plot made using analyzingScenarioTable.r. Proof of concept only - values are off!](https://osf.io/h5g2i/)
+
 [Map of Atlantis NEUS region made using mappingNEUS.R. ](https://osf.io/hc53m/)
