@@ -1,6 +1,6 @@
 Welcome to the AtlantisNEUS_R wiki!
 
-Herein is a repository of R scripts and functions useful for setting up Atlantis runs and analyzing (plotting) the outputs from runs. 
+Herein is a repository of my R scripts and functions useful for setting up Atlantis runs and analyzing (plotting) the outputs from runs, both for spatial runs, and for skill assessment work
 
 # AtlantisNEUS_R
 
@@ -23,6 +23,8 @@ Once we're confident that the scripts and functions are working they will be upl
 - running biomultiplot.r        -- script for running biomultiplot
 - running catch_multiplot.r     -- script for running catchmultiplot
 - VertNamesInPlotOrderNEUS      -- data file needed to run PlotOUt...
+- /Skill                        -- Skill assessment scripts
+- /NOBA                         -- Scripts for Norwegian - Barents Sea Atlantis model
 
 ## Examples of output-plots:
 [Plot made using biomultiplot.r function](https://osf.io/4ju7w/)
